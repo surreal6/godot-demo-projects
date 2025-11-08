@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dkj52hsfhnk5v"]
+
+[ext_resource type="Script" uid="uid://d2hqhuld7kux5" path="res://show_spectrum_stereo.gd" id="1_5c88n"]
+[ext_resource type="AudioStream" uid="uid://dl3ppges2sw77" path="res://maldita.ogg" id="2_nisgn"]
+
+[node name="ShowSpectrumStereo" type="Node2D"]
+position = Vector2(136, 80)
+script = ExtResource("1_5c88n")
+
+[node name="Player" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_nisgn")
+autoplay = true
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(0, 144)
+offset = Vector2(440, 100)
